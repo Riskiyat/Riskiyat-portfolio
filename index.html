@@ -704,6 +704,87 @@ letter-spacing: -.4px;
     padding: 70px 0;
   }
 }
+/* RDP LIGHT BRAND THEME */
+
+:root {
+  --rdp-orange: #F26A21;
+  --rdp-dark: #202124;
+  --rdp-white: #FFFFFF;
+  --rdp-light: #F7F7F7;
+}
+
+/* Main page */
+html,
+body {
+  background: var(--rdp-white) !important;
+  color: var(--rdp-dark) !important;
+}
+
+/* Remove the dark background overlay */
+body::before {
+  display: none !important;
+}
+
+/* Main sections */
+main,
+section,
+.hero {
+  background-color: var(--rdp-white) !important;
+  color: var(--rdp-dark) !important;
+}
+
+/* Headings and highlighted text */
+h1, h2, h3, h4,
+.hero p,
+section p {
+  color: var(--rdp-dark);
+}
+
+h1 span,
+h2 span,
+.logo span,
+.eyebrow {
+  color: var(--rdp-orange) !important;
+}
+
+/* Navigation */
+.nav-links a {
+  color: var(--rdp-dark) !important;
+}
+
+.nav-links a:hover {
+  color: var(--rdp-orange) !important;
+}
+
+/* Buttons */
+.nav-button,
+button,
+.btn,
+.cta-button {
+  background: var(--rdp-orange) !important;
+  border-color: var(--rdp-orange) !important;
+  color: #FFFFFF !important;
+}
+
+/* Cards and content panels */
+.card,
+.service-card,
+.project-card {
+  background: var(--rdp-light);
+  color: var(--rdp-dark);
+  border-color: #E8E8E8;
+}
+
+/* Links and accents */
+a {
+  accent-color: var(--rdp-orange);
+}
+
+::selection {
+  background: var(--rdp-orange);
+  color: #FFFFFF;
+}
+
   </style>
 </head>
 
